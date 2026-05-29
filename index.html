@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood-Based Music Recommender</title>
+    <!-- Modern premium font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide icons for play icon -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="glass-container main-wrapper">
+        <header>
+            <h1>How are you feeling?</h1>
+            <p>Select your vibe and let the music speak.</p>
+        </header>
+
+        <div class="mood-picker">
+            <button class="mood-btn" data-mood="😊">
+                <span class="emoji">😊</span>
+                <span class="label">Happy</span>
+            </button>
+            <button class="mood-btn" data-mood="😢">
+                <span class="emoji">😢</span>
+                <span class="label">Sad</span>
+            </button>
+            <button class="mood-btn active" data-mood="🎶">
+                <span class="emoji">🎶</span>
+                <span class="label">Chill</span>
+            </button>
+            <button class="mood-btn" data-mood="🚀">
+                <span class="emoji">🚀</span>
+                <span class="label">Hype</span>
+            </button>
+            <button class="mood-btn" data-mood="🔥">
+                <span class="emoji">🔥</span>
+                <span class="label">Workout</span>
+            </button>
+        </div>
+
+        <div class="results-header">
+            <h2 id="results-title">Your Chill Mix</h2>
+        </div>
+
+        <div class="cards-container" id="recommendations-container">
+            <!-- Cards will be injected dynamically -->
+            <div class="loading-state">
+                <div class="spinner"></div>
+                <p>Curating your vibe...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
